@@ -1,10 +1,13 @@
 using Microsoft.AspNetCore.Mvc;
+using Microsoft.EntityFrameworkCore;
+using SnapFolio.Data;
 using SnapFolio.Models;
+using SnapFolio.ViewModels;
 using System.Diagnostics;
 
 namespace SnapFolio.Controllers
 {
-    public class HomeController : Controller
+    public class HomeController(ApplicationDbContext context) : Controller
     {
         public IActionResult Index()
         {
@@ -20,7 +23,13 @@ namespace SnapFolio.Controllers
         }
         public IActionResult Portfolio()
         {
-            return View();
+            PortofolioVm portofolioVm = new PortofolioVm
+            {
+                Projects = context.Projects
+                .Include(p => p.Images)
+                .ToList()
+            };
+            return View(portofolioVm);
         }
         public IActionResult Services()
         {

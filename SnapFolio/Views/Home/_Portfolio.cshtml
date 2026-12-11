@@ -1,4 +1,5 @@
-﻿<section id="portfolio" class="portfolio section">
+﻿@model SnapFolio.ViewModels.PortofolioVm
+<section id="portfolio" class="portfolio section">
 
     <!-- Section Title -->
     <div class="container section-title" data-aos="fade-up">
@@ -26,6 +27,24 @@
                 <div class="col-lg-9">
                     <div class="row gy-4 portfolio-container isotope-container" data-aos="fade-up" data-aos-delay="200">
 
+						@foreach (var project in Model.Projects)
+                        {
+                            <div class="col-lg-6 col-md-6 portfolio-item isotope-item filter-@project.ProjectType">
+                                <div class="portfolio-wrap">
+                                    <img src="assets/img/portfolio/portfolio-2.webp" class="img-fluid" alt="Portfolio Image" loading="lazy">
+                                    <div class="portfolio-info">
+                                        <div class="content">
+                                            <span class="category">Web Design</span>
+                                            <h4>Woodcraft Design</h4>
+                                            <div class="portfolio-links">
+                                                <a href="assets/img/portfolio/portfolio-2.webp" class="glightbox" title="Woodcraft Design"><i class="bi bi-plus-lg"></i></a>
+                                                <a href="portfolio-details.html" title="More Details"><i class="bi bi-arrow-right"></i></a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div><!-- End Portfolio Item -->
+                        }
                         <div class="col-lg-6 col-md-6 portfolio-item isotope-item filter-photography">
                             <div class="portfolio-wrap">
                                 <img src="assets/img/portfolio/portfolio-portrait-1.webp" class="img-fluid" alt="Portfolio Image" loading="lazy">
