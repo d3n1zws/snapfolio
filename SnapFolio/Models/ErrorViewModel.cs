@@ -1,4 +1,4 @@
-namespace SnapFolio.Models
+namespace SnapFolio.Web.Models
 {
     public class ErrorViewModel
     {

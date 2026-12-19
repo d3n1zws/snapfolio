@@ -1,3 +1,6 @@
 <Solution>
-  <Project Path="SnapFolio/SnapFolio.csproj" />
+  <Project Path="SnapFolio.Application/SnapFolio.Application.csproj" Id="d193f568-7596-47b7-9a72-6f07223868dc" />
+  <Project Path="SnapFolio.Domain/SnapFolio.Domain.csproj" Id="b11abe21-2e17-4009-b10b-8f258be0bdbc" />
+  <Project Path="SnapFolio.Infrastructure/SnapFolio.Infrastructure.csproj" Id="012f56cc-a680-4fb0-aa72-390b2bd17e4b" />
+  <Project Path="SnapFolio/SnapFolio.Web.csproj" />
 </Solution>

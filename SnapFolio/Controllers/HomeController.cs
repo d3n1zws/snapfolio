@@ -1,7 +1,7 @@
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
-using SnapFolio.Data;
-using SnapFolio.Models;
+using SnapFolio.Infrastructure.Data;
+using SnapFolio.Domain.Models;
 using SnapFolio.ViewModels;
 using System.Diagnostics;
 

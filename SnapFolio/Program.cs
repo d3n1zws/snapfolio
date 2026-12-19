@@ -1,5 +1,5 @@
 using Microsoft.EntityFrameworkCore;
-using SnapFolio.Data;
+using SnapFolio.Infrastructure.Data;
 
 var builder = WebApplication.CreateBuilder(args);
 

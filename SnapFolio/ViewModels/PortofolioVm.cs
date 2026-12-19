@@ -1,4 +1,4 @@
-﻿using SnapFolio.Models;
+﻿using SnapFolio.Domain.Models;
 
 namespace SnapFolio.ViewModels
 {
